@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-19T12:35:18.393271+00:00",
-  "stationCount": 16,
+  "timestamp": "2026-12-19T17:14:47.437215+00:00",
+  "stationCount": 23,
   "totalStations": 262,
-  "batchUpdated": 16,
+  "batchUpdated": 8,
   "errors": 0,
-  "dailyRequestsUsed": 38,
-  "schedule": "batch=16 at 18:05 IST",
+  "dailyRequestsUsed": 46,
+  "schedule": "batch=8 at 22:44 IST",
   "stations": {
     "12460941246": {
       "name": "Bharat Petroleum",
@@ -177,10 +177,87 @@
       "lat": 13.070381,
       "lng": 80.203997,
       "priority": "medium",
-      "updatedAt": "2026-12-19T12:35:18.393271+00:00",
-      "currentSpeed": 16,
+      "updatedAt": "2026-12-19T17:14:47.437215+00:00",
+      "currentSpeed": 23,
+      "freeFlowSpeed": 23,
+      "congestion": "low",
+      "confidence": 1
+    },
+    "13968707201": {
+      "name": "Trugaz Auto LPG",
+      "lat": 13.072536,
+      "lng": 80.2020985,
+      "priority": "medium",
+      "updatedAt": "2026-12-19T17:14:47.437215+00:00",
+      "currentSpeed": 22,
+      "freeFlowSpeed": 26,
+      "congestion": "low",
+      "confidence": 1
+    },
+    "13987389710": {
+      "name": "Hindustan Petroleum",
+      "lat": 12.9546102,
+      "lng": 80.1603677,
+      "priority": "high",
+      "updatedAt": "2026-12-19T17:14:47.437215+00:00",
+      "currentSpeed": 42,
+      "freeFlowSpeed": 42,
+      "congestion": "low",
+      "confidence": 1
+    },
+    "13987389712": {
+      "name": "Bharat Petroleum",
+      "lat": 12.9544908,
+      "lng": 80.1607361,
+      "priority": "high",
+      "updatedAt": "2026-12-19T17:14:47.437215+00:00",
+      "currentSpeed": 42,
+      "freeFlowSpeed": 42,
+      "congestion": "low",
+      "confidence": 1
+    },
+    "13990412460": {
+      "name": "Go Gas",
+      "lat": 12.9546654,
+      "lng": 80.1598292,
+      "priority": "medium",
+      "updatedAt": "2026-12-19T17:14:47.437215+00:00",
+      "currentSpeed": 42,
+      "freeFlowSpeed": 42,
+      "congestion": "low",
+      "confidence": 1
+    },
+    "14059881502": {
+      "name": "Nayara Energy",
+      "lat": 13.0928078,
+      "lng": 80.2320844,
+      "priority": "high",
+      "updatedAt": "2026-12-19T17:14:47.437215+00:00",
+      "currentSpeed": 22,
       "freeFlowSpeed": 22,
-      "congestion": "medium",
+      "congestion": "low",
+      "confidence": 1
+    },
+    "14059886601": {
+      "name": "Bharat Petroleum Pump Station Ayanavaram",
+      "lat": 13.09795,
+      "lng": 80.2385171,
+      "priority": "high",
+      "updatedAt": "2026-12-19T17:14:47.437215+00:00",
+      "currentSpeed": 18,
+      "freeFlowSpeed": 18,
+      "congestion": "low",
+      "confidence": 1
+    },
+    "14480289350": {
+      "name": "Fuel Station",
+      "lat": 12.9425858,
+      "lng": 80.0725991,
+      "priority": "low",
+      "updatedAt": "2026-12-19T17:14:47.437215+00:00",
+      "currentSpeed": 30,
+      "freeFlowSpeed": 30,
+      "congestion": "low",
       "confidence": 1
     }
   }
