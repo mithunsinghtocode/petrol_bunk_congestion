@@ -1,5 +1,5 @@
 {
-  "fetched_ts": 1797227846.2169828,
+  "fetched_ts": 1798008283.6793594,
   "stations": [
     {
       "id": 248343706,
@@ -55,22 +55,6 @@
       "brand": "",
       "lat": 13.0493343,
       "lng": 80.25305,
-      "priority": "low"
-    },
-    {
-      "id": 303284326,
-      "name": "Fuel Station",
-      "brand": "",
-      "lat": 13.0851617,
-      "lng": 80.2835544,
-      "priority": "low"
-    },
-    {
-      "id": 303284327,
-      "name": "Fuel Station",
-      "brand": "",
-      "lat": 13.0862218,
-      "lng": 80.2812471,
       "priority": "low"
     },
     {
@@ -2096,6 +2080,22 @@
       "lat": 12.922024,
       "lng": 80.1653505,
       "priority": "high"
+    },
+    {
+      "id": 1595704885,
+      "name": "Shell Petrol Bunk",
+      "brand": "Shell",
+      "lat": 13.1229585,
+      "lng": 80.1096218,
+      "priority": "high"
+    },
+    {
+      "id": 1595704888,
+      "name": "Auto LPG Petrol Bunk",
+      "brand": "KR Fuels",
+      "lat": 13.1230602,
+      "lng": 80.1098518,
+      "priority": "medium"
     }
   ],
   "area": "chennai_metro",
