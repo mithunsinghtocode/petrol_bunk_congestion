@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-23T14:22:59.406749+00:00",
-  "stationCount": 16,
+  "timestamp": "2026-12-23T20:00:48.501141+00:00",
+  "stationCount": 20,
   "totalStations": 262,
-  "batchUpdated": 16,
+  "batchUpdated": 5,
   "errors": 0,
-  "dailyRequestsUsed": 28,
-  "schedule": "batch=16 at 19:52 IST",
+  "dailyRequestsUsed": 5,
+  "schedule": "batch=5 at 01:30 IST",
   "stations": {
     "393768353": {
       "name": "HP",
@@ -177,11 +177,55 @@
       "lat": 13.0073497,
       "lng": 80.2002828,
       "priority": "high",
-      "updatedAt": "2026-12-23T14:22:59.406749+00:00",
-      "currentSpeed": 22,
+      "updatedAt": "2026-12-23T20:00:48.501141+00:00",
+      "currentSpeed": 33,
       "freeFlowSpeed": 33,
-      "congestion": "medium",
-      "confidence": 1.0
+      "congestion": "low",
+      "confidence": 1
+    },
+    "996517640": {
+      "name": "Indian Oil",
+      "lat": 12.9594013,
+      "lng": 80.2139555,
+      "priority": "high",
+      "updatedAt": "2026-12-23T20:00:48.501141+00:00",
+      "currentSpeed": 33,
+      "freeFlowSpeed": 33,
+      "congestion": "low",
+      "confidence": 1
+    },
+    "1145642233": {
+      "name": "Indian Oil",
+      "lat": 12.8560784,
+      "lng": 80.0700462,
+      "priority": "high",
+      "updatedAt": "2026-12-23T20:00:48.501141+00:00",
+      "currentSpeed": 51,
+      "freeFlowSpeed": 51,
+      "congestion": "low",
+      "confidence": 1
+    },
+    "1184301895": {
+      "name": "Fuel Station",
+      "lat": 13.0383055,
+      "lng": 80.0525266,
+      "priority": "low",
+      "updatedAt": "2026-12-23T20:00:48.501141+00:00",
+      "currentSpeed": 27,
+      "freeFlowSpeed": 27,
+      "congestion": "low",
+      "confidence": 1
+    },
+    "1185702590": {
+      "name": "Fuel Station",
+      "lat": 13.1151535,
+      "lng": 80.1016715,
+      "priority": "low",
+      "updatedAt": "2026-12-23T20:00:48.501141+00:00",
+      "currentSpeed": 29,
+      "freeFlowSpeed": 29,
+      "congestion": "low",
+      "confidence": 1
     }
   }
 }
