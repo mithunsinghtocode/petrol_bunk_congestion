@@ -1,5 +1,5 @@
 {
-  "fetched_ts": 1798008283.6793594,
+  "fetched_ts": 1798613877.2182863,
   "stations": [
     {
       "id": 248343706,
@@ -1098,14 +1098,6 @@
       "priority": "high"
     },
     {
-      "id": 10296799043,
-      "name": "Bharat Petroleum",
-      "brand": "Bharat Petroleum",
-      "lat": 13.010343,
-      "lng": 80.2588836,
-      "priority": "high"
-    },
-    {
       "id": 10316739373,
       "name": "Bharat Petroleum",
       "brand": "Bharat Petroleum",
@@ -1738,6 +1730,38 @@
       "priority": "low"
     },
     {
+      "id": 14522013704,
+      "name": "Shell",
+      "brand": "Shell",
+      "lat": 13.0494132,
+      "lng": 80.1062285,
+      "priority": "high"
+    },
+    {
+      "id": 14522013737,
+      "name": "Indian Oil",
+      "brand": "Indian Oil",
+      "lat": 13.0454265,
+      "lng": 80.1134179,
+      "priority": "high"
+    },
+    {
+      "id": 14527336364,
+      "name": "Fuel Station",
+      "brand": "",
+      "lat": 13.0444198,
+      "lng": 80.2702239,
+      "priority": "low"
+    },
+    {
+      "id": 14527396320,
+      "name": "Fuel Station",
+      "brand": "",
+      "lat": 13.0920125,
+      "lng": 80.2696907,
+      "priority": "low"
+    },
+    {
       "id": 44074948,
       "name": "Hindustan Petroleum",
       "brand": "Hindustan Petroleum",
@@ -2096,6 +2120,14 @@
       "lat": 13.1230602,
       "lng": 80.1098518,
       "priority": "medium"
+    },
+    {
+      "id": 1598096005,
+      "name": "Bharat Petroleum",
+      "brand": "Bharat Petroleum",
+      "lat": 13.1197367,
+      "lng": 80.096852,
+      "priority": "high"
     }
   ],
   "area": "chennai_metro",
